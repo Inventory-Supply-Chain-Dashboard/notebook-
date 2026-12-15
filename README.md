@@ -20,7 +20,8 @@ for the Inventory and Supply Chain project.
 ## Author
 
 Damodharan S M
-## DATA CHART
+## WORK FLOW
+DATA CHART
 
 Data covers 2013 to 2017, with 10 stores and 50 items
 Strong upward trend year over year
