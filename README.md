@@ -34,3 +34,7 @@ Strong upward trend year over year
 Yearly seasonality with a July peak and a January low
 Weekly cycle with Sunday highest and Monday lowest
 Large differences between stores, so the model needs store-level forecasts
+
+## Model Forcasting Fig
+  <img width="765" height="461" alt="image" src="https://github.com/user-attachments/assets/2cdc17a3-22ff-4ec6-9231-4e96b4eb13c8" />
+
