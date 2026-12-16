@@ -32,6 +32,10 @@ Visible weekly cycle
 Dataset: 2013 to 2017, 10 stores, 50 items
 Strong upward trend year over year
 Yearly seasonality with a July peak and a January low
+
+## Actual vs Pretector total sales chart
+<img width="967" height="377" alt="image" src="https://github.com/user-attachments/assets/da7f547a-85c1-483d-80c0-8179d95c15dd" />
+
 Weekly cycle with Sunday highest and Monday lowest
 Large differences between stores, so the model needs store-level forecasts
 
