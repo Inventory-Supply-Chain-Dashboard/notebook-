@@ -42,3 +42,7 @@ Large differences between stores, so the model needs store-level forecasts
 ## Model Forcasting Fig
   <img width="765" height="461" alt="image" src="https://github.com/user-attachments/assets/2cdc17a3-22ff-4ec6-9231-4e96b4eb13c8" />
 
+  ## model trainng result
+  Built a LightGBM demand forecasting model for 500 store-item series (913K records), reducing forecast error by ~30% versus a seasonal baseline (SMAPE 12.46%).
+  LightGBM achieved a SMAPE of 12.46% and MAE of 5.92 on the Oct to Dec 2017 validation set, a ~30% improvement over a seasonal-naive baseline (17.86% SMAPE)
+
